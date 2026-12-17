@@ -1,0 +1,1 @@
+var json_PuncakGunung_7 = {"type":"FeatureCollection","name":"PuncakGunung_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1"},"geometry":{"type":"Point","coordinates":[117.958972799166744,-8.246465193661646]}}]}
